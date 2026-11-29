@@ -11,3 +11,7 @@
 - Support and limitations: https://chiragmirani.github.io/ogi/support.html
 - Privacy: https://chiragmirani.github.io/ogi/privacy.html
 - OGI does not contact rescuers and is not an emergency service. App claims describe developer-documented functionality, not independent accuracy testing.
+
+## Emergency guides
+- [How to stay warm without power: checklist](https://chiragmirani.github.io/ogi/blog/stay-warm-without-power/): a public, printable winter power outage guide by Chirag Mirani. Covers the first hour, keeping one room warm, safe heating, when to leave and a checklist. Includes links to Red Cross, CDC and National Weather Service sources, plus a 35-second demonstration of OGI answering offline. Published November 28, 2026.
+- [Guide index](https://chiragmirani.github.io/ogi/blog/)
