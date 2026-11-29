@@ -29,7 +29,8 @@
     if (!link) return;
     var action = link.getAttribute('data-goatcounter-click');
     var eventName = action === 'professional-linkedin' ? 'linkedin_click' :
-      action.indexOf('app-store-') === 0 ? 'app_store_click' : 'research_click';
+      action.indexOf('app-store-') === 0 ? 'app_store_click' :
+      action.indexOf('series3-') === 0 ? 'project_click' : 'research_click';
     window.gtag('event', eventName, {
       link_id: action,
       link_url: link.href,
