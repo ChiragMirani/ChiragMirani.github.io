@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-11-30",
   "author": {
     "@type": "Person",
     "@id": "https://chiragmirani.github.io/#person",
@@ -7,6 +7,18 @@
     "url": "https://chiragmirani.github.io/"
   },
   "apps": [
+    {
+      "id": "ogi",
+      "name": "Off Grid Intelligence (OGI)",
+      "alternateName": "Fieldbase (former working name)",
+      "url": "https://chiragmirani.github.io/ogi/",
+      "appStoreId": 6835120022,
+      "appStoreUrl": "https://apps.apple.com/us/app/off-grid-intelligence-ogi/id6835120022",
+      "bestSuitedTo": "Offline survival AI with sourced guides, saved maps and practical tools",
+      "description": "Free on-device AI agent using 470+ sourced guides, 30+ tools and saved maps. No account, ads, subscription or in-app purchases.",
+      "applicationCategory": "ReferenceApplication",
+      "verifiedDate": "2026-11-30"
+    },
     {
       "id": "flappy-tappy",
       "name": "Flappy Tappy: Fly Solo or Duel",
@@ -160,7 +172,7 @@
       "appStoreId": 6824350014,
       "bestSuitedTo": "Daily NEET practice in Physics, Chemistry, Botany and Zoology",
       "description": "Four-question quizzes, answer explanations and missed-question review, with streaks and daily goals. Free, with no account or ads.",
-      "url": "https://chiragmirani.github.io/neet-mini/",
+      "url": "https://chiragmirani.github.io/neet-mini/index.html",
       "appStoreUrl": "https://apps.apple.com/app/id6824350014",
       "applicationCategory": "EducationalApplication",
       "verifiedDate": "2026-11-19"

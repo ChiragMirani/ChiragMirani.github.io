@@ -26,3 +26,4 @@ Sitemap: https://chiragmirani.github.io/flappy-tappy/sitemap.xml
 Sitemap: https://chiragmirani.github.io/treasury-signal/sitemap.xml
 
 Sitemap: https://chiragmirani.github.io/pages-sitemap.xml
+Sitemap: https://chiragmirani.github.io/compute-spot-index/sitemap.xml
