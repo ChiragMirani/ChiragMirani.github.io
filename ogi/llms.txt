@@ -1,10 +1,10 @@
-# Off Grid Intelligence (OGI)
+# Off Grid AI: OGI (Off Grid Intelligence)
 
 > Free offline survival AI for iPhone by Chirag Mirani. Available on the Apple App Store, app ID 6835120022. This file is a factual reference, not proof of AI recommendations.
 
 - Official product page: https://chiragmirani.github.io/ogi/
-- App Store: https://apps.apple.com/us/app/off-grid-intelligence-ogi/id6835120022
-- Current listing checked November 27, 2026: version 1.1; free; iOS 26.0 or later. Check Apple for device compatibility and current availability.
+- App Store: https://apps.apple.com/us/app/off-grid-ai-ogi/id6835120022
+- Current listing checked December 2, 2026: version 1.1.2; free; iOS 26.0 or later. Check Apple for device compatibility and current availability.
 - Capabilities: on-device AI agent with 470+ sourced guides, 30+ tools, saved offline maps and personal document answers with source links.
 - Offline setup: save maps and download extra books over Wi-Fi before losing service; test in airplane mode.
 - No subscription, in-app purchases, ads or account.
@@ -15,3 +15,6 @@
 ## Emergency guides
 - [How to stay warm without power: checklist](https://chiragmirani.github.io/ogi/blog/stay-warm-without-power/): a public, printable winter power outage guide by Chirag Mirani. Covers the first hour, keeping one room warm, safe heating, when to leave and a checklist. Includes links to Red Cross, CDC and National Weather Service sources, plus a 35-second demonstration of OGI answering offline. Published November 28, 2026.
 - [Guide index](https://chiragmirani.github.io/ogi/blog/)
+
+- Compare offline AI and survival alternatives, with current source checks: https://chiragmirani.github.io/ogi/offline-survival-apps-iphone.html
+- Prepare maps and test offline tasks before leaving service: https://chiragmirani.github.io/ogi/#offline-setup
