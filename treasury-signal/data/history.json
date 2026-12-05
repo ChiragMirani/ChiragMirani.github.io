@@ -454,6 +454,456 @@
       }
     ],
     "start_yield_pct": 4.94,
+    "end_yield_pct": 5.01,
+    "yield_change_bp": 7.0,
+    "score_bp": -7.0,
+    "outcome_status": "completed"
+  },
+  {
+    "signal_date": "2026-12-04",
+    "forecast_end": "2026-12-11",
+    "issued_at_utc": "2026-12-05T22:42:14.782729+00:00",
+    "model": "weekly-14-quarterly-tips-2026-11-07-v5",
+    "position": 1,
+    "view": "Bullish Duration",
+    "checklist_score": 1,
+    "prob_yield_down_uncalibrated": 0.6422656622395213,
+    "answers": {
+      "us_eq": 1,
+      "em_eq": -1,
+      "oil": 1,
+      "usd": 1,
+      "vix": -1,
+      "slack": 1,
+      "pce": -1,
+      "real": 1,
+      "curve": -1,
+      "de10": 1,
+      "jp10": 1,
+      "uk10": -1,
+      "dec": -1,
+      "tips_30": 0
+    },
+    "publisher_sources": [
+      {
+        "series": "VIXCLS",
+        "observation_date": "2026-12-04",
+        "value": 21.67,
+        "publisher_field": "CLOSE",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-11-06",
+          "last": "2026-12-03",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+            "retrieved_at_utc": "2026-12-05T22:42:10.899414+00:00",
+            "raw_sha256": "768a06929407201bd6e943863f641ff3572bce7ef07453bd6728ef6bc95cb0c6"
+          }
+        ]
+      },
+      {
+        "series": "DGS10",
+        "observation_date": "2026-12-04",
+        "value": 5.01,
+        "publisher_field": "Treasury par yield (DGS10)",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-11-04",
+          "last": "2026-12-03",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://treasurycalculator.com/treasury-yields",
+            "retrieved_at_utc": "2026-12-05T22:42:10.170855+00:00",
+            "raw_sha256": "43a8d7df134f65bef205633172f67d69383cb4d89e52218bb604d192acbfe514"
+          }
+        ]
+      },
+      {
+        "series": "DGS2",
+        "observation_date": "2026-12-04",
+        "value": 4.79,
+        "publisher_field": "Treasury par yield (DGS2)",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-11-04",
+          "last": "2026-12-03",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://treasurycalculator.com/treasury-yields",
+            "retrieved_at_utc": "2026-12-05T22:42:10.563575+00:00",
+            "raw_sha256": "43a8d7df134f65bef205633172f67d69383cb4d89e52218bb604d192acbfe514"
+          }
+        ]
+      },
+      {
+        "series": "DEXUSEU",
+        "observation_date": "2026-11-24",
+        "value": 1.0968,
+        "publisher_field": "Federal Reserve H.10 noon buying rate",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-10-26",
+          "last": "2026-11-23",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm",
+            "retrieved_at_utc": "2026-12-05T22:42:11.450840+00:00",
+            "raw_sha256": "8bb298ca6c55c7bcc3d9c816566ff23ead59312b019f3fd0898df7c9baebf460",
+            "release_date": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "series": "DEXUSEU",
+        "observation_date": "2026-11-25",
+        "value": 1.0979,
+        "publisher_field": "Federal Reserve H.10 noon buying rate",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-10-26",
+          "last": "2026-11-23",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm",
+            "retrieved_at_utc": "2026-12-05T22:42:11.450840+00:00",
+            "raw_sha256": "8bb298ca6c55c7bcc3d9c816566ff23ead59312b019f3fd0898df7c9baebf460",
+            "release_date": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "series": "DEXUSEU",
+        "observation_date": "2026-11-27",
+        "value": 1.0939,
+        "publisher_field": "Federal Reserve H.10 noon buying rate",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-10-26",
+          "last": "2026-11-23",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm",
+            "retrieved_at_utc": "2026-12-05T22:42:11.450840+00:00",
+            "raw_sha256": "8bb298ca6c55c7bcc3d9c816566ff23ead59312b019f3fd0898df7c9baebf460",
+            "release_date": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "series": "DEXJPUS",
+        "observation_date": "2026-11-24",
+        "value": 159.15,
+        "publisher_field": "Federal Reserve H.10 noon buying rate",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-10-26",
+          "last": "2026-11-23",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm",
+            "retrieved_at_utc": "2026-12-05T22:42:11.886495+00:00",
+            "raw_sha256": "cb48455aa414e442db508bd21d658b7b0e114d70cb34e0a107e4be444b1e201b",
+            "release_date": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "series": "DEXJPUS",
+        "observation_date": "2026-11-25",
+        "value": 158.71,
+        "publisher_field": "Federal Reserve H.10 noon buying rate",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-10-26",
+          "last": "2026-11-23",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm",
+            "retrieved_at_utc": "2026-12-05T22:42:11.886495+00:00",
+            "raw_sha256": "cb48455aa414e442db508bd21d658b7b0e114d70cb34e0a107e4be444b1e201b",
+            "release_date": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "series": "DEXJPUS",
+        "observation_date": "2026-11-27",
+        "value": 159.52,
+        "publisher_field": "Federal Reserve H.10 noon buying rate",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-10-26",
+          "last": "2026-11-23",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm",
+            "retrieved_at_utc": "2026-12-05T22:42:11.886495+00:00",
+            "raw_sha256": "cb48455aa414e442db508bd21d658b7b0e114d70cb34e0a107e4be444b1e201b",
+            "release_date": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "series": "DEXUSUK",
+        "observation_date": "2026-11-24",
+        "value": 1.3114,
+        "publisher_field": "Federal Reserve H.10 noon buying rate",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-10-26",
+          "last": "2026-11-23",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_uk.htm",
+            "retrieved_at_utc": "2026-12-05T22:42:12.358833+00:00",
+            "raw_sha256": "c6241f00925eec9176f09c108838d36367166c1397d1f0313f3be2b3738a86d4",
+            "release_date": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "series": "DEXUSUK",
+        "observation_date": "2026-11-25",
+        "value": 1.3105,
+        "publisher_field": "Federal Reserve H.10 noon buying rate",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-10-26",
+          "last": "2026-11-23",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_uk.htm",
+            "retrieved_at_utc": "2026-12-05T22:42:12.358833+00:00",
+            "raw_sha256": "c6241f00925eec9176f09c108838d36367166c1397d1f0313f3be2b3738a86d4",
+            "release_date": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "series": "DEXUSUK",
+        "observation_date": "2026-11-27",
+        "value": 1.3103,
+        "publisher_field": "Federal Reserve H.10 noon buying rate",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-10-26",
+          "last": "2026-11-23",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_uk.htm",
+            "retrieved_at_utc": "2026-12-05T22:42:12.358833+00:00",
+            "raw_sha256": "c6241f00925eec9176f09c108838d36367166c1397d1f0313f3be2b3738a86d4",
+            "release_date": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "series": "DEXCAUS",
+        "observation_date": "2026-11-24",
+        "value": 1.4312,
+        "publisher_field": "Federal Reserve H.10 noon buying rate",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-10-26",
+          "last": "2026-11-23",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ca.htm",
+            "retrieved_at_utc": "2026-12-05T22:42:12.753645+00:00",
+            "raw_sha256": "7d781eb2f78c76022f5ae88b33b7e258fd72c2ea445a3c750f3ba08fcf7ccbc4",
+            "release_date": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "series": "DEXCAUS",
+        "observation_date": "2026-11-25",
+        "value": 1.4209,
+        "publisher_field": "Federal Reserve H.10 noon buying rate",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-10-26",
+          "last": "2026-11-23",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ca.htm",
+            "retrieved_at_utc": "2026-12-05T22:42:12.753645+00:00",
+            "raw_sha256": "7d781eb2f78c76022f5ae88b33b7e258fd72c2ea445a3c750f3ba08fcf7ccbc4",
+            "release_date": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "series": "DEXCAUS",
+        "observation_date": "2026-11-27",
+        "value": 1.4239,
+        "publisher_field": "Federal Reserve H.10 noon buying rate",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-10-26",
+          "last": "2026-11-23",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ca.htm",
+            "retrieved_at_utc": "2026-12-05T22:42:12.753645+00:00",
+            "raw_sha256": "7d781eb2f78c76022f5ae88b33b7e258fd72c2ea445a3c750f3ba08fcf7ccbc4",
+            "release_date": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "series": "DEXSZUS",
+        "observation_date": "2026-11-24",
+        "value": 0.835,
+        "publisher_field": "Federal Reserve H.10 noon buying rate",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-10-26",
+          "last": "2026-11-23",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_sz.htm",
+            "retrieved_at_utc": "2026-12-05T22:42:13.244727+00:00",
+            "raw_sha256": "851b09fa3035fe81efe0165ad156cd3d9130173e53de22450a1fe185191ae580",
+            "release_date": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "series": "DEXSZUS",
+        "observation_date": "2026-11-25",
+        "value": 0.8296,
+        "publisher_field": "Federal Reserve H.10 noon buying rate",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-10-26",
+          "last": "2026-11-23",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_sz.htm",
+            "retrieved_at_utc": "2026-12-05T22:42:13.244727+00:00",
+            "raw_sha256": "851b09fa3035fe81efe0165ad156cd3d9130173e53de22450a1fe185191ae580",
+            "release_date": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "series": "DEXSZUS",
+        "observation_date": "2026-11-27",
+        "value": 0.8354,
+        "publisher_field": "Federal Reserve H.10 noon buying rate",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-10-26",
+          "last": "2026-11-23",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_sz.htm",
+            "retrieved_at_utc": "2026-12-05T22:42:13.244727+00:00",
+            "raw_sha256": "851b09fa3035fe81efe0165ad156cd3d9130173e53de22450a1fe185191ae580",
+            "release_date": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "series": "DEXUSAL",
+        "observation_date": "2026-11-24",
+        "value": 0.6633,
+        "publisher_field": "Federal Reserve H.10 noon buying rate",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-10-26",
+          "last": "2026-11-23",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_al.htm",
+            "retrieved_at_utc": "2026-12-05T22:42:13.706139+00:00",
+            "raw_sha256": "1344c7b8c1f75e2a25b965b23b78350bc65c248cbfe5add0d2275132c1748ce9",
+            "release_date": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "series": "DEXUSAL",
+        "observation_date": "2026-11-25",
+        "value": 0.6598,
+        "publisher_field": "Federal Reserve H.10 noon buying rate",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-10-26",
+          "last": "2026-11-23",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_al.htm",
+            "retrieved_at_utc": "2026-12-05T22:42:13.706139+00:00",
+            "raw_sha256": "1344c7b8c1f75e2a25b965b23b78350bc65c248cbfe5add0d2275132c1748ce9",
+            "release_date": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "series": "DEXUSAL",
+        "observation_date": "2026-11-27",
+        "value": 0.6645,
+        "publisher_field": "Federal Reserve H.10 noon buying rate",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-10-26",
+          "last": "2026-11-23",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_al.htm",
+            "retrieved_at_utc": "2026-12-05T22:42:13.706139+00:00",
+            "raw_sha256": "1344c7b8c1f75e2a25b965b23b78350bc65c248cbfe5add0d2275132c1748ce9",
+            "release_date": "2026-11-30"
+          }
+        ]
+      }
+    ],
+    "start_yield_pct": 5.01,
     "end_yield_pct": null,
     "yield_change_bp": null,
     "score_bp": null,
