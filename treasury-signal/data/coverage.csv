@@ -3,3 +3,4 @@ signal_date,status,issued_at_utc
 2026-11-13,completed,2026-11-14T11:41:20.516630+00:00
 2026-11-20,completed,2026-11-21T00:34:35.384936+00:00
 2026-11-27,pending,2026-11-28T00:36:08.695982+00:00
+2026-12-04,no_forecast_recorded,
