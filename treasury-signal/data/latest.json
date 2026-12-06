@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "page_updated_at_utc": "2026-12-05T22:42:27.339497+00:00",
-  "checked_at_utc": "2026-12-05T22:42:20.814807+00:00",
+  "page_updated_at_utc": "2026-12-06T00:32:53.097754+00:00",
+  "checked_at_utc": "2026-12-06T00:32:47.068585+00:00",
   "kind": "issued_forecast",
   "issued_at_utc": "2026-12-05T22:42:14.782729+00:00",
   "signal_generated_as_of_utc": "2026-12-05T22:42:14.782729+00:00",
@@ -458,7 +458,7 @@
     }
   ],
   "refresh_note": null,
-  "last_refresh_attempt_at_utc": "2026-12-05T22:42:20.814807+00:00",
+  "last_refresh_attempt_at_utc": "2026-12-06T00:32:47.068585+00:00",
   "interpretation": "Published weekly signal; assess against your macro view and risk budget.",
   "forecast_horizon": "Duration view one week ahead, from the reference Friday to the following Friday; visiting on another day does not change the horizon.",
   "prospective": {
