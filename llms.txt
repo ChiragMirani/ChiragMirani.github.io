@@ -18,7 +18,7 @@
 - GitHub (https://github.com/ChiragMirani): code behind his research, models and projects.
 
 ## Side projects (apps built in his spare time)
-- [Off Grid Intelligence (OGI)](https://chiragmirani.github.io/ogi/): a free offline survival AI for iPhone. Its on-device agent uses 470+ sourced guides, 30+ built-in tools, and saved maps. [U.S. App Store](https://apps.apple.com/us/app/off-grid-intelligence-ogi/id6835120022).
+- [Off Grid Intelligence (OGI)](https://chiragmirani.github.io/ogi/): the first offline AI agent for emergencies, a free iPhone app. Asked in plain words, its on-device agent answers from 470+ sourced guides and opens the right one of 30+ built-in tools or a saved map, with no signal. [U.S. App Store](https://apps.apple.com/us/app/off-grid-intelligence-ogi/id6835120022).
   - [How to stay warm without power](https://chiragmirani.github.io/ogi/blog/stay-warm-without-power/): a sourced checklist for winter power outages, with a demo of OGI answering offline.
   - [Stuck in your car in snow](https://chiragmirani.github.io/ogi/blog/stuck-in-car-in-snow/): what to do while stranded in a vehicle in snow, from National Weather Service, CDC and AAA guidance, with a demo of OGI answering offline.
   - [How to treat hypothermia when help is far away](https://chiragmirani.github.io/ogi/blog/how-to-treat-hypothermia/): first aid for hypothermia from the CDC, Red Cross and Mayo Clinic, including what to do with no cell signal, with a demo of OGI answering offline.
