@@ -29,7 +29,7 @@ header.site a:first-child::before,body>.wrap>header a:first-child::before{conten
   margin-right:10px;vertical-align:-7px;border-radius:6px;background:url(/ogi/ogi-icon-256.png) center/cover}
 header .full{font-weight:600}
 @media (max-width:480px){header .full{display:none}}
-header.site a,body>.wrap>header a{white-space:nowrap}
+header.site a,body>.wrap>header a{white-space:nowrap;min-height:44px;display:inline-flex;align-items:center}
 header.site a+a{font-weight:500;text-decoration:underline;text-underline-offset:3px}
 
 main,.wrap{max-width:44rem;margin:0 auto;padding:0 16px 48px}
@@ -77,7 +77,7 @@ th{background:var(--soft);text-align:left}
 td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
 
 /* App section. */
-.cta{display:inline-block;background:var(--link);color:#fff!important;padding:13px 20px;border-radius:8px;font-weight:600;text-decoration:none}
+.cta{display:inline-block;min-height:44px;background:var(--link);color:#fff!important;padding:13px 20px;border-radius:8px;font-weight:600;text-decoration:none}
 p.cta{display:block;background:none;padding:0;color:inherit!important;font-weight:400}
 p.cta a{color:var(--link)}
 figure{margin:1.4em 0;text-align:center}
@@ -98,4 +98,5 @@ footer.site a{color:var(--muted)}
   body{font-size:12pt;color:#000;background:#fff}
   .stop{background:#fff;color:#000;border:2px solid #000}.stop strong:first-child{background:#fff;color:#000}
   a{color:#000}
+  article>ol:not(.sources):not(.quote)>li{break-inside:avoid}
 }
