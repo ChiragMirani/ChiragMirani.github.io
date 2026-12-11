@@ -101,40 +101,10 @@
   ]
 }
 </script>
-<style>
-:root{--bg:#fbfaf7;--ink:#1d2228;--muted:#5d6670;--line:#e3e0d8;--accent:#b8862b;--card:#ffffff;--stop-bg:#fdecea;--stop:#9b1c1c}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121416;--ink:#e9e6df;--muted:#a3a9b0;--line:#2b3036;--accent:#e0b157;--card:#1a1d21;--stop-bg:#2e1616;--stop:#f19a9a;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#121416;--ink:#e9e6df;--muted:#a3a9b0;--line:#2b3036;--accent:#e0b157;--card:#1a1d21;--stop-bg:#2e1616;--stop:#f19a9a;color-scheme:dark}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 Georgia,"Iowan Old Style",serif}
-header.site,footer.site{font:15px/1.4 -apple-system,system-ui,sans-serif;color:var(--muted)}
-header.site{max-width:720px;margin:0 auto;padding:18px 16px;display:flex;justify-content:space-between;align-items:center}
-header.site a{color:var(--ink);text-decoration:none;font-weight:600}
-main{max-width:720px;margin:0 auto;padding:0 16px 48px}
-h1{font-size:2.1rem;line-height:1.2;margin:.4em 0 .2em;text-wrap:balance}
-h2{font:700 1.35rem/1.3 -apple-system,system-ui,sans-serif;margin:2em 0 .5em;text-wrap:balance}
-h3{font:700 1.05rem/1.3 -apple-system,system-ui,sans-serif;margin:1.4em 0 .3em}
-.meta{font:14px/1.4 -apple-system,system-ui,sans-serif;color:var(--muted);margin-bottom:1.2em}
-.answer{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:14px 18px;border-radius:8px}
-.box{padding:12px 16px;border-radius:8px;margin:1em 0;font-size:.95rem}
-.stop{background:var(--stop-bg);color:var(--stop)}
-ol li,ul li{margin:.35em 0}
-a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
-figure{margin:1.4em 0;text-align:center}
-figure video{max-width:100%;width:320px;border-radius:18px;border:1px solid var(--line)}
-figcaption{font:14px/1.4 -apple-system,system-ui,sans-serif;color:var(--muted);margin-top:6px}
-.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-.shots img{width:100%;border-radius:14px;border:1px solid var(--line)}
-.cta{display:inline-block;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:10px;font:600 16px -apple-system,system-ui,sans-serif;text-decoration:none}
-.tablewrap{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:.95rem}
-td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
-.sources{font-size:.9rem}
-@media print{header.site,footer.site,figure,.cta,.noprint{display:none}body{font-size:12pt}}
-</style>
+<link rel="stylesheet" href="/ogi/blog/guide.css">
 </head>
 <body>
-<header class="site"><a href="/ogi/">OGI: Off Grid Intelligence</a><a href="/ogi/blog/" style="font-weight:400;color:var(--muted)">All guides</a></header>
+<header class="site"><a href="/ogi/">OGI<span class="full">: Off Grid Intelligence</span></a><a href="https://apps.apple.com/us/app/off-grid-ai-ogi/id6835120022">Get the free app</a></header>
 <main>
 <article>
 <h1>How to stay warm without power</h1>
@@ -146,7 +116,7 @@ td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertic
 
 <p class="noprint">Want this on your phone when there's no signal? <a href="https://apps.apple.com/us/app/off-grid-intelligence-ogi/id6835120022"><strong>OGI (Off Grid Intelligence)</strong></a> is my free iPhone app. Its AI runs on the phone itself. It answers questions like these with no internet. <a href="#ogi">See it in action</a>.</p>
 
-<div class="box stop"><strong>Get help now</strong> if your carbon monoxide alarm goes off. Get help if anyone feels dizzy, sick or confused. Get outside first, then call 911. Call 911 for signs of hypothermia too. This guide does not replace emergency services.</div>
+<div class="box stop"><strong>Get help now</strong> Get help if your carbon monoxide alarm goes off. Get help if anyone feels dizzy, sick or confused. Get outside first, then call 911. Call 911 for signs of hypothermia too. This guide does not replace emergency services.</div>
 
 <p>Long winter outages often take out phone service and the internet too. That's when you need advice most. So I put the steps in one place. They come from the Red Cross, the Centers for Disease Control and Prevention (CDC), the National Weather Service and other official sources. Print this page or save it before the storm.</p>
 
@@ -240,7 +210,7 @@ td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertic
 <p><strong>OGI (Off Grid Intelligence)</strong> is my free iPhone app. Its AI runs on the phone itself, so it answers with no internet and no signal. Here's a real exchange. I recorded it on an iPhone simulator. The answer comes from guides saved on the phone, not from the internet.</p>
 
 <figure>
-<video controls playsinline preload="metadata" poster="step3-answer.jpg" src="stay-warm-demo.mp4"></video>
+<video controls playsinline preload="none" poster="step3-answer.jpg" src="stay-warm-demo.mp4"></video>
 <figcaption>35 seconds, recorded with no signal and the battery at 12%. I asked: "The power is out and the house is getting cold. How do I keep my family warm?" OGI answered from its saved guides.</figcaption>
 </figure>
 
@@ -307,6 +277,6 @@ td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertic
 <p class="meta">How I made this page: I wrote it with help from an AI assistant. I checked every distance, time and temperature against the official pages above. The OGI answer and video are from the app itself, recorded again on Friday, December 11, 2026.</p>
 </article>
 </main>
-<footer class="site" style="max-width:720px;margin:0 auto;padding:16px">© 2026 Chirag Mirani · <a href="/ogi/">OGI: Off Grid Intelligence</a></footer>
+<footer class="site">© 2026 Chirag Mirani · <a href="/ogi/">OGI: Off Grid Intelligence</a></footer>
 </body>
 </html>
