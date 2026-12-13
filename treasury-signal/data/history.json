@@ -904,6 +904,96 @@
       }
     ],
     "start_yield_pct": 5.01,
+    "end_yield_pct": 4.88,
+    "yield_change_bp": -13.0,
+    "score_bp": 13.0,
+    "outcome_status": "completed"
+  },
+  {
+    "signal_date": "2026-12-11",
+    "forecast_end": "2026-12-18",
+    "issued_at_utc": "2026-12-13T00:35:59.805306+00:00",
+    "model": "weekly-14-quarterly-tips-2026-11-07-v5",
+    "position": 1,
+    "view": "Bullish Duration",
+    "checklist_score": 5,
+    "prob_yield_down_uncalibrated": 0.6012084744220829,
+    "answers": {
+      "us_eq": 1,
+      "em_eq": 1,
+      "oil": 1,
+      "usd": 1,
+      "vix": 1,
+      "slack": 1,
+      "pce": -1,
+      "real": 1,
+      "curve": -1,
+      "de10": 1,
+      "jp10": 1,
+      "uk10": -1,
+      "dec": -1,
+      "tips_30": 0
+    },
+    "publisher_sources": [
+      {
+        "series": "DGS10",
+        "observation_date": "2026-12-11",
+        "value": 4.88,
+        "publisher_field": "10 Yr",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-11-12",
+          "last": "2026-12-10",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?_format=csv&field_tdr_date_value=2026&page=&type=daily_treasury_yield_curve",
+            "retrieved_at_utc": "2026-12-13T00:35:58.936205+00:00",
+            "raw_sha256": "0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf"
+          }
+        ]
+      },
+      {
+        "series": "DGS2",
+        "observation_date": "2026-12-11",
+        "value": 4.74,
+        "publisher_field": "2 Yr",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-11-12",
+          "last": "2026-12-10",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?_format=csv&field_tdr_date_value=2026&page=&type=daily_treasury_yield_curve",
+            "retrieved_at_utc": "2026-12-13T00:35:58.936205+00:00",
+            "raw_sha256": "0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf"
+          }
+        ]
+      },
+      {
+        "series": "VIXCLS",
+        "observation_date": "2026-12-11",
+        "value": 23.25,
+        "publisher_field": "CLOSE",
+        "overlap_check": {
+          "observations": 20,
+          "first": "2026-11-13",
+          "last": "2026-12-10",
+          "max_absolute_difference": 0.0
+        },
+        "sources": [
+          {
+            "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+            "retrieved_at_utc": "2026-12-13T00:35:59.284692+00:00",
+            "raw_sha256": "78d57dbee431ece410b33312b85854152107f072e2ccf743a3a12abe3112eb06"
+          }
+        ]
+      }
+    ],
+    "start_yield_pct": 4.88,
     "end_yield_pct": null,
     "yield_change_bp": null,
     "score_bp": null,
