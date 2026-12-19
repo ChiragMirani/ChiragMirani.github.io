@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "page_updated_at_utc": "2026-12-13T00:36:06.508485+00:00",
-  "checked_at_utc": "2026-12-13T00:36:03.159134+00:00",
+  "page_updated_at_utc": "2026-12-19T00:39:25.418034+00:00",
+  "checked_at_utc": "2026-12-19T00:35:29.640633+00:00",
   "kind": "issued_forecast",
   "issued_at_utc": "2026-12-13T00:35:59.805306+00:00",
   "signal_generated_as_of_utc": "2026-12-13T00:35:59.805306+00:00",
-  "reference_period_ended": false,
+  "reference_period_ended": true,
   "model": "weekly-14-quarterly-tips-2026-11-07-v5",
   "reading": {
     "reference_friday": "2026-12-11",
@@ -34,10 +34,10 @@
     "votes_neutral": 1,
     "view": "Bullish Duration"
   },
-  "requested_reference_friday": "2026-12-11",
-  "requested_reference_status": "issued",
-  "requested_forecast_end": "2026-12-18",
-  "requested_issued_view": "Bullish Duration",
+  "requested_reference_friday": "2026-12-18",
+  "requested_reference_status": "unavailable",
+  "requested_forecast_end": "2026-12-25",
+  "requested_issued_view": null,
   "publisher_sources": [
     {
       "series": "DGS10",
@@ -97,9 +97,9 @@
       ]
     }
   ],
-  "refresh_note": null,
-  "last_refresh_attempt_at_utc": "2026-12-13T00:36:03.159134+00:00",
-  "interpretation": "Published weekly signal; assess against your macro view and risk budget.",
+  "refresh_note": "Data refresh did not complete; the previous dated reading is retained.",
+  "last_refresh_attempt_at_utc": "2026-12-19T00:35:29.640633+00:00",
+  "interpretation": "No forecast has been issued for the week ending December 25, 2026.",
   "forecast_horizon": "Duration view one week ahead, from the reference Friday to the following Friday; visiting on another day does not change the horizon.",
   "prospective": {
     "issued": 6,
