@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "page_updated_at_utc": "2026-12-20T00:37:06.048972+00:00",
-  "checked_at_utc": "2026-12-20T00:37:02.871498+00:00",
+  "page_updated_at_utc": "2026-12-26T00:35:09.659600+00:00",
+  "checked_at_utc": "2026-12-26T00:32:22.273896+00:00",
   "kind": "issued_forecast",
   "issued_at_utc": "2026-12-20T00:37:00.178968+00:00",
   "signal_generated_as_of_utc": "2026-12-20T00:37:00.178968+00:00",
-  "reference_period_ended": false,
+  "reference_period_ended": true,
   "model": "weekly-14-quarterly-tips-2026-11-07-v5",
   "reading": {
     "reference_friday": "2026-12-18",
@@ -34,10 +34,10 @@
     "votes_neutral": 1,
     "view": "Bullish Duration"
   },
-  "requested_reference_friday": "2026-12-18",
-  "requested_reference_status": "issued",
-  "requested_forecast_end": "2026-12-25",
-  "requested_issued_view": "Bullish Duration",
+  "requested_reference_friday": "2026-12-25",
+  "requested_reference_status": "unavailable",
+  "requested_forecast_end": "2027-01-01",
+  "requested_issued_view": null,
   "publisher_sources": [
     {
       "series": "DGS10",
@@ -1099,9 +1099,9 @@
       ]
     }
   ],
-  "refresh_note": null,
-  "last_refresh_attempt_at_utc": "2026-12-20T00:37:02.871498+00:00",
-  "interpretation": "Published weekly signal; assess against your macro view and risk budget. December 25 is a U.S. market holiday. Without a December 25 Treasury yield, this forecast will remain unscored.",
+  "refresh_note": "The December 25 refresh could not complete because the required Friday observations were unavailable. The December 18 reading has expired.",
+  "last_refresh_attempt_at_utc": "2026-12-26T00:32:22.273896+00:00",
+  "interpretation": "No forecast was issued for the week ending January 1, 2027. U.S. Treasury markets were closed on December 25 for Christmas. There was no Friday yield to score the December 18 forecast or issue a new one for the week ending January 1.",
   "forecast_horizon": "Duration view one week ahead, from the reference Friday to the following Friday; visiting on another day does not change the horizon.",
   "prospective": {
     "issued": 7,
@@ -1132,7 +1132,7 @@
     }
   },
   "calendar_note": {
-    "text": "December 25 is a U.S. market holiday. Without a December 25 Treasury yield, this forecast will remain unscored.",
-    "source": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-the-christmas-day-and-u-k-boxing-day-holidays-2026"
+    "text": "U.S. Treasury markets were closed on December 25 for Christmas. There was no Friday yield to score the December 18 forecast or issue a new one for the week ending January 1.",
+    "source": "https://www.sifma.org/resources/general/holiday-schedule"
   }
 }

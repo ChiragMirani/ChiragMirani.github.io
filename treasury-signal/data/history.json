@@ -2089,6 +2089,6 @@
     "end_yield_pct": null,
     "yield_change_bp": null,
     "score_bp": null,
-    "outcome_status": "pending"
+    "outcome_status": "unscored"
   }
 ]
