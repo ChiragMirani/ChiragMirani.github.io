@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "page_updated_at_utc": "2026-12-26T00:35:09.659600+00:00",
-  "checked_at_utc": "2026-12-26T00:32:22.273896+00:00",
+  "page_updated_at_utc": "2026-12-27T00:28:16.313103+00:00",
+  "checked_at_utc": "2026-12-27T00:27:09.224769+00:00",
   "kind": "issued_forecast",
   "issued_at_utc": "2026-12-20T00:37:00.178968+00:00",
   "signal_generated_as_of_utc": "2026-12-20T00:37:00.178968+00:00",
@@ -1100,7 +1100,7 @@
     }
   ],
   "refresh_note": "The December 25 refresh could not complete because the required Friday observations were unavailable. The December 18 reading has expired.",
-  "last_refresh_attempt_at_utc": "2026-12-26T00:32:22.273896+00:00",
+  "last_refresh_attempt_at_utc": "2026-12-27T00:27:09.224769+00:00",
   "interpretation": "No forecast was issued for the week ending January 1, 2027. U.S. Treasury markets were closed on December 25 for Christmas. There was no Friday yield to score the December 18 forecast or issue a new one for the week ending January 1.",
   "forecast_horizon": "Duration view one week ahead, from the reference Friday to the following Friday; visiting on another day does not change the horizon.",
   "prospective": {
