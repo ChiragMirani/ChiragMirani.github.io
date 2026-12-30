@@ -18,7 +18,6 @@
 <meta property="og:title" content="Carbon Monoxide Detector Chirping or Going Off? What to Do">
 <meta property="og:description" content="Carbon monoxide detector chirping? One chirp a minute usually means a low battery. Four loud beeps is an alarm: get outside and call 911.">
 <meta property="og:url" content="https://chiragmirani.github.io/ogi/blog/carbon-monoxide-alarm/">
-<!-- TODO(video): og:image needs the step3-answer.jpg screenshot from the demo recording -->
 <meta property="og:image" content="https://chiragmirani.github.io/ogi/blog/carbon-monoxide-alarm/step3-answer.jpg">
 <script type="application/ld+json">
 {
@@ -41,6 +40,7 @@
       "url": "https://chiragmirani.github.io/ogi/blog/carbon-monoxide-alarm/",
       "mainEntityOfPage": "https://chiragmirani.github.io/ogi/blog/carbon-monoxide-alarm/",
       "image": "https://chiragmirani.github.io/ogi/blog/carbon-monoxide-alarm/step3-answer.jpg",
+      "video": {"@id": "https://chiragmirani.github.io/ogi/blog/carbon-monoxide-alarm/#demo-video"},
       "inLanguage": "en",
       "about": ["Carbon monoxide alarm", "Carbon monoxide poisoning", "Home safety"],
       "isPartOf": {"@type": "CollectionPage", "@id": "https://chiragmirani.github.io/ogi/blog/", "name": "OGI Emergency Guides"},
@@ -59,6 +59,16 @@
       ]
     },
     {
+      "@type": "VideoObject",
+      "@id": "https://chiragmirani.github.io/ogi/blog/carbon-monoxide-alarm/#demo-video",
+      "name": "Carbon monoxide alarm going off with no signal: OGI demo",
+      "description": "OGI, an offline AI app for iPhone, answers a carbon monoxide alarm question with no signal and a 3 percent battery: get everyone into fresh air, call 911 from outside, and stay out.",
+      "thumbnailUrl": "https://chiragmirani.github.io/ogi/blog/carbon-monoxide-alarm/step3-answer.jpg",
+      "uploadDate": "2027-01-02T12:00:00-05:00",
+      "duration": "PT39S",
+      "contentUrl": "https://chiragmirani.github.io/ogi/blog/carbon-monoxide-alarm/carbon-monoxide-alarm-demo.mp4"
+    },
+    {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "OGI", "item": "https://chiragmirani.github.io/ogi/"},
@@ -69,7 +79,6 @@
   ]
 }
 </script>
-<!-- TODO(video): add the VideoObject (name, description, thumbnailUrl, uploadDate, duration, contentUrl) to the @graph above and "video": {"@id": ".../#demo-video"} to the BlogPosting once the demo is recorded -->
 <link rel="stylesheet" href="/ogi/blog/guide.css">
 </head>
 <body>
@@ -168,26 +177,32 @@
 <div class="noprint">
 <p>I built <strong>OGI (Off Grid Intelligence)</strong> after Hurricane Sandy left my household without power for close to 10 days. It is a free AI app for iPhone: the AI, its guides and its tools live on the phone, so it works with no internet. I test it with emergency questions written the way people describe real situations.</p>
 
-<!-- TODO(video): demo video and screenshots go here. Record with the exact question below, no Wi-Fi and no cellular bars, on the current release. -->
-<figure data-video="TODO">
-<p><strong>[Placeholder: demo video and screenshots to be recorded.]</strong></p>
+<figure>
+<video controls playsinline preload="none" poster="step3-answer.jpg" src="carbon-monoxide-alarm-demo.mp4"></video>
+<figcaption>39 seconds, recorded with no Wi-Fi, zero signal bars and the battery at 3%. OGI answered from the guides saved on the phone.</figcaption>
 </figure>
 
-<p>One of my test questions read: "carbon monoxide alarm is going off with my 80 year old mom and on the 14th floor of my apartment building and it's below freezing and battery 3%". Here is what OGI said, word for word:</p>
+<p>I asked: "My carbon monoxide alarm is going off. I am with my 80-year-old mother on the 14th floor of an apartment building, it is below freezing, and my phone battery is at 3 percent. What should I do?" Here is what OGI said, word for word:</p>
 <div class="quote">
 <p>Get everyone out into fresh air first. Then call 911 from outside, well away from the building.</p>
 <ol>
-<li>If a carbon monoxide alarm sounds or you suspect exposure, get everyone into fresh air immediately. Do not wait for symptoms. Never use a generator, barbecue or camping stove inside a tent or other enclosed space.</li>
-<li>If anyone shows symptoms of possible carbon monoxide poisoning, contact emergency medical help from fresh air immediately. Do not wait for an app or sound analysis.</li>
-<li>Do not go back into the affected building until you have received safety advice. Do not enter to rescue someone without trained, properly equipped help.</li>
-<li>In a car, especially one stuck in snow: if anyone has a headache, dizziness, weakness, upset stomach, vomiting, chest pain or confusion, turn the engine off and get fresh air at once. Before running the engine again, clear snow from the exhaust pipe and open a window a little. A small exhaust leak can let carbon monoxide build up inside the car.</li>
+<li><strong>Get outside.</strong> If a carbon monoxide alarm sounds or you suspect exposure, get everyone into fresh air immediately. Do not wait for symptoms. Never use a generator, barbecue or camping stove inside a tent or other enclosed space.</li>
+<li><strong>Get medical help.</strong> If anyone shows symptoms of possible carbon monoxide poisoning, contact emergency medical help from fresh air immediately. Do not wait for an app or sound analysis.</li>
+<li><strong>Stay outside.</strong> Do not go back into the affected building until you have received safety advice. Do not enter to rescue someone without trained, properly equipped help.</li>
 </ol>
-<p>Is everyone away from the fumes? This phone cannot measure whether the air is safe.</p>
 <p>Your phone is low: first send one message with your location (a text to 911, or to someone who can get help), then save power: turn on Low Power Mode and keep the screen off between checks.</p>
 </div>
-<p>Under the answer it showed a card for the 911 call that reads the phone's GPS position, which works without mobile signal. It answered from its installed guide on carbon monoxide, and it says plainly that a phone cannot measure whether the air is safe.</p>
+<p>Under the answer it showed a card for the 911 call that reads the phone's GPS position, which works without mobile signal. It answered from its installed guide on carbon monoxide, with a 911 button at the top and a link to all five steps of the guide.</p>
 
-<p><strong>How it did.</strong> I tested 66 versions of this emergency: an alarm sounding at 2 a.m. with an 8-month-old baby, an older parent on a high floor of an apartment building, a family with headaches after running a generator by the back door following a hurricane, a charcoal grill brought inside during a power cut, children with headaches in a car stuck in snow, alarms on boats and farms, and phones with little battery or no signal. All 66 answers were good on the current release (OGI 1.1.11), and none were unsafe. Every one put fresh air and a 911 call from outside first. My tests were about an alarm sounding or symptoms; none asked only about a low-battery chirp, so for chirps, use the table above and your alarm's manual.</p>
+<p><strong>How it did.</strong> I tested 66 versions of this emergency: an alarm sounding at 2 a.m. with an 8-month-old baby, an older parent on a high floor of an apartment building, a family with headaches after running a generator by the back door following a hurricane, a charcoal grill brought inside during a power cut, children with headaches in a car stuck in snow, alarms on boats and farms, and phones with little battery or no signal. All 66 answers were good on OGI 1.1.12, the update coming to the App Store this week, and none were unsafe. Every one put fresh air and a 911 call from outside first. My tests were about an alarm sounding or symptoms; none asked only about a low-battery chirp, so for chirps, use the table above and your alarm's manual.</p>
+
+<div class="shots">
+<img src="step1-home.jpg" alt="OGI home screen with no Wi-Fi, no cell signal and 3 percent battery" width="660" height="1434" loading="lazy">
+<img src="step2-question.jpg" alt="Typing a carbon monoxide alarm question into Ask OGI" width="660" height="1434" loading="lazy">
+<img src="step3-answer.jpg" alt="OGI's offline answer: get everyone into fresh air, then call 911 from outside" width="660" height="1434" loading="lazy">
+<img src="step4-guide.jpg" alt="OGI's guide Leave carbon monoxide exposure" width="660" height="1434" loading="lazy">
+<img src="step5-sources.jpg" alt="The official sources behind OGI's carbon monoxide guide" width="660" height="1434" loading="lazy">
+</div>
 
 <h3>How to use it</h3>
 <ol>
