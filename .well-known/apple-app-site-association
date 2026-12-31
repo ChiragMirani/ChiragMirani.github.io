@@ -4,7 +4,7 @@
       {
         "appIDs": ["5G4ATXQY57.co.justforward.throughtheringpro"],
         "components": [
-          { "/": "/ft/*", "comment": "Flappy Tappy friend challenges and duel invitations" }
+          { "/": "/ft/*", "comment": "Through the Ring friend challenges and duel invitations" }
         ]
       }
     ]

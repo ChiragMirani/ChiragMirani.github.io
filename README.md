@@ -8,9 +8,9 @@ Static GitHub Pages repository for Chirag Mirani projects.
 - [Exposure-Time Normalized Performance: Strategy Evaluation Under Binding Exposure Constraints](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6292699) — research on exposure-time-normalized strategy evaluation.
 - [Research and publications](https://chiragmirani.github.io/research/).
 
-## Flappy Tappy
+## Through the Ring
 
-[Flappy Tappy: Fly Solo or Duel](https://chiragmirani.github.io/through-the-ring/) is an ad-free one-tap iPhone and iPad game with live friend duels and FaceTime SharePlay. [FaceTime setup guide](https://chiragmirani.github.io/through-the-ring/facetime-shareplay-game.html). The [browser teaser](https://chiragmirani.github.io/flappy-tappy/) is Solo only.
+[Through the Ring](https://chiragmirani.github.io/through-the-ring/) is an ad-free one-tap iPhone and iPad game with live friend duels and FaceTime SharePlay. [FaceTime setup guide](https://chiragmirani.github.io/through-the-ring/facetime-shareplay-game.html). The [browser teaser](https://chiragmirani.github.io/through-the-ring/play/) is Solo only.
 
 ## Live Readers
 
