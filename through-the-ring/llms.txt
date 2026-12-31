@@ -7,7 +7,9 @@ Solo works offline. Online duels and FaceTime SharePlay require a connection. Ot
 - Full iPhone/iPad app: https://apps.apple.com/us/app/id1203310957
 - Marketing page: https://chiragmirani.github.io/through-the-ring/
 - Browser Solo preview (a taste of the game, not multiplayer): https://chiragmirani.github.io/through-the-ring/play/
-- Privacy, including version-specific optional analytics: https://chiragmirani.github.io/through-the-ring/privacy.html
+- Android game: https://play.google.com/store/apps/details?id=com.flappytappy
+- Android privacy: https://chiragmirani.github.io/ft/privacy.html
+- iPhone and iPad privacy, including version-specific optional analytics: https://chiragmirani.github.io/through-the-ring/privacy.html
 - FaceTime SharePlay guide: https://chiragmirani.github.io/through-the-ring/facetime-shareplay-game.html
 - Friend duels use SharePlay during a FaceTime call; Apple confirms SharePlay support in the listing's Supports section.
 - Support: https://chiragmirani.github.io/through-the-ring/support.html
